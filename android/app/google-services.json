@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "59042127872",
+    "project_id": "musicmarket-3f259",
+    "storage_bucket": "musicmarket-3f259.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59042127872:android:d941a8fe1ba4aa624278e5",
+        "android_client_info": {
+          "package_name": "com.example.music_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc4PUmcV6O9Hyrsoh42UF9nZQYWo3ZDrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59042127872:android:270069645e124a624278e5",
+        "android_client_info": {
+          "package_name": "com.example.music_swap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc4PUmcV6O9Hyrsoh42UF9nZQYWo3ZDrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

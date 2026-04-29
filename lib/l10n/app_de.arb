@@ -1,0 +1,390 @@
+{
+  "appTitle": "MusicMarket",
+  "@appTitle": {
+    "description": "Marken-/Produktname als große Überschrift"
+  },
+
+  "tagline": "einfach, schnell, bequem",
+  "@tagline": {
+    "description": "Kurzer 3-Wort-Untertitel unter dem Titel"
+  },
+
+  "landingDescription": "Deine Plattform für den perfekten Music-Match. Verbinde dich mit Playlistern und Influencern.",
+  "@landingDescription": {
+    "description": "Kurzer Absatz, der das Produkt beschreibt"
+  },
+
+  "bulletOfferSongs": "Biete deine Songs Playlisern an",
+  "@bulletOfferSongs": {
+    "description": "Aufzählungspunkt 1"
+  },
+
+  "bulletFindPlaylists": "Suche Playlists für deinen Song",
+  "@bulletFindPlaylists": {
+    "description": "Aufzählungspunkt 2"
+  },
+
+  "bulletFindInfluencers": "Suche Influencer mit Reichweite",
+  "@bulletFindInfluencers": {
+    "description": "Aufzählungspunkt 3"
+  },
+
+  "ctaStartNow": "Jetzt starten",
+  "@ctaStartNow": {
+    "description": "Primärer CTA-Button"
+  },
+
+  "footerNewHere": "Neu hier?",
+  "@footerNewHere": {
+    "description": "Text vor dem Registrierungslink"
+  },
+
+  "footerCreateAccount": "Kostenloses Konto erstellen",
+  "@footerCreateAccount": {
+    "description": "Klickbarer Registrierungs-Linktext"
+  },
+
+  "loginTitle": "Anmelden",
+  "@loginTitle": { "description": "Titel der Login-Karte" },
+
+  "emailLabel": "E-Mail",
+  "@emailLabel": { "description": "Label für das E-Mail-Feld" },
+
+  "emailHint": "beispiel@mail.com",
+  "@emailHint": { "description": "Hinweistext für E-Mail-Feld" },
+
+  "emailRequired": "Bitte E-Mail eingeben",
+  "@emailRequired": { "description": "Validierung: E-Mail erforderlich" },
+
+  "emailInvalid": "Ungültige E-Mail-Adresse",
+  "@emailInvalid": { "description": "Validierung: E-Mail ungültig" },
+
+  "passwordLabel": "Passwort",
+  "@passwordLabel": { "description": "Label für das Passwortfeld" },
+
+  "passwordRequired": "Bitte Passwort eingeben",
+  "@passwordRequired": { "description": "Validierung: Passwort erforderlich" },
+
+  "passwordTooShort": "Passwort muss mindestens 6 Zeichen haben",
+  "@passwordTooShort": { "description": "Validierung: Mindestlänge Passwort" },
+
+  "loginCta": "Anmelden",
+  "@loginCta": { "description": "Login-Button" },
+
+  "loginSuccess": "Anmeldung erfolgreich!",
+  "@loginSuccess": { "description": "Snackbar nach erfolgreicher Anmeldung" },
+
+  "noAccountPrefix": "Noch kein Konto? ",
+  "@noAccountPrefix": { "description": "Text vor dem Registrierungslink" },
+
+  "registerNow": "Jetzt registrieren",
+  "@registerNow": { "description": "Klickbarer Registrierungslink" },
+
+  "registerTitle": "Registrieren",
+  "@registerTitle": { "description": "Titel der Registrier-Karte" },
+
+  "usernameLabel": "Benutzername",
+  "@usernameLabel": { "description": "Label für Benutzername" },
+
+  "usernameRequired": "Bitte Benutzernamen eingeben",
+  "@usernameRequired": { "description": "Validierung: Benutzername erforderlich" },
+
+  "usernameAlreadyExists": "Benutzername ist bereits vergeben",
+  "@usernameAlreadyExists": { "description": "Validierung: Benutzername existiert schon" },
+
+  "usernameTooShort": "Benutzername muss mindestens 3 Zeichen haben",
+"@usernameTooShort": {
+  "description": "Validierung: Mindestlänge Benutzername"
+},
+
+
+  "passwordConfirmLabel": "Passwort bestätigen",
+  "@passwordConfirmLabel": { "description": "Label für Passwort-Bestätigung" },
+
+  "passwordConfirmRequired": "Bitte Passwort bestätigen",
+  "@passwordConfirmRequired": { "description": "Validierung: Passwortbestätigung erforderlich" },
+
+  "passwordsDoNotMatch": "Passwörter stimmen nicht überein",
+  "@passwordsDoNotMatch": { "description": "Validierung: Passwörter unterschiedlich" },
+
+  "registerCta": "Registrieren",
+  "@registerCta": { "description": "Registrieren-Button" },
+
+  "registerSuccessTitle": "✅ Erfolgreich",
+  "@registerSuccessTitle": { "description": "Dialogtitel nach erfolgreicher Registrierung" },
+
+  "registerSuccessMessage": "Deine Registrierung war erfolgreich!",
+  "@registerSuccessMessage": { "description": "Dialogtext nach erfolgreicher Registrierung" },
+
+  "ok": "OK",
+  "@ok": { "description": "Allgemeine OK-Schaltfläche" },
+
+  "alreadyHaveAccountPrefix": "Bereits ein Konto? ",
+  "@alreadyHaveAccountPrefix": { "description": "Text vor dem Login-Link" },
+
+  "loginNow": "Jetzt anmelden",
+  "@loginNow": { "description": "Klickbarer Login-Link" },
+
+  "forgotPassword": "Passwort vergessen?",
+  "@forgotPassword": {
+    "description": "Klickbarer Link oder Button zum Zurücksetzen des Passworts"
+  },
+
+  "forgotPasswordTitle": "Passwort zurücksetzen",
+  "@forgotPasswordTitle": {
+    "description": "Titel für die Passwort-zurücksetzen-Seite"
+  },
+
+  "forgotPasswordInstructions": "Bitte gib deine E-Mail-Adresse ein, um einen Link zum Zurücksetzen des Passworts zu erhalten.",
+  "@forgotPasswordInstructions": {
+    "description": "Hilfetext auf der Passwort-zurücksetzen-Seite"
+  },
+
+  "forgotPasswordEmailSent": "Ein Link zum Zurücksetzen wurde an deine E-Mail gesendet.",
+  "@forgotPasswordEmailSent": {
+    "description": "Snackbar nach dem Versenden der E-Mail"
+  },
+
+  "forgotPasswordError": "E-Mail konnte nicht gesendet werden. Bitte versuche es erneut.",
+  "@forgotPasswordError": {
+    "description": "Fehlermeldung wenn Zurücksetzen fehlschlägt"
+  },
+
+  "resetCta": "Link senden",
+  "@resetCta": {
+    "description": "Button-Text zum Senden des Passwort-Reset-Links"
+  },
+
+  "mine": "Meins",
+"playlistOffer": "Playlisten anbieten",
+"offers": "Angebote",
+"influencerOffer": "Influencer anbieten",
+"promotion": "Promotion",
+"songOffer": "Songs anbieten",
+"createPlaylist": "Neue Playlist erstellen",
+"managePlaylists": "Meine Playlisten verwalten",
+"addInfluencer": "Neuen Influencer hinzufügen",
+"manageInfluencers": "Meine Influencer verwalten",
+"addSong": "Neuen Song anbieten",
+"manageSongs": "Meine Songs verwalten",
+"placeholderBanner": "Platzhalter Werbebanner",
+"advertisement": "Werbung",
+"publisherSection": "Publisher",
+"createAdvertisement": "Werbung erstellen",
+"publishAdvertisementSubtitle": "Neue Werbung in der App veröffentlichen",
+"publishAdvertisement": "Werbung veröffentlichen",
+"advertisementPublished": "Werbung veröffentlicht!",
+"adImageRequired": "Bitte ein Bild auswählen.",
+"adImageDimensionError": "Bild muss {bannerWidth}×{bannerHeight} px groß sein (Verhältnis ~{ratio}:1). Dein Bild ist {width}×{height} px.",
+"@adImageDimensionError": {
+  "placeholders": {
+    "bannerWidth": { "type": "int" },
+    "bannerHeight": { "type": "int" },
+    "ratio": { "type": "String" },
+    "width": { "type": "int" },
+    "height": { "type": "int" }
+  }
+},
+"errorSomethingWrong": "Etwas ist schiefgelaufen",
+"musicSwipeTitle": "Music Swipe",
+"chooseCategory": "Wähle deine Kategorie",
+"playlistSwiping": "Playlist Swiping",
+"discoverPlaylists": "Entdecke kuratierte Playlists",
+"influencerOffers": "Influencer Angebote",
+"discoverInfluencers": "Entdecke Influencer Kooperationen",
+"songOffers": "Song Angebote",
+"discoverSongs": "Entdecke einzelne Songs",
+"available": "verfügbar",
+"comingSoon": "Kommt bald",
+"songsTapped": "Songs geklickt",
+
+  "profileNotifications": "Benachrichtigungen",
+  "profilePushNotifications": "Push-Benachrichtigungen",
+  "profileEmailNotifications": "E-Mail-Benachrichtigungen",
+  "profileAccount": "Konto",
+  "profileChangeEmail": "E-Mail-Adresse ändern",
+  "profileChangePassword": "Passwort ändern",
+  "profileDeleteAccount": "Mein Konto löschen",
+  "profileContactSupport": "Support kontaktieren",
+  "profileLogout": "Abmelden",
+  "profileLegal": "Rechtliches",
+  "profileLegalInformation": "Rechtliche Informationen",
+  "profileUsername": "Benutzername",
+
+  "changeEmailTitle": "E-Mail ändern",
+  "changeEmailNewEmail": "Neue E-Mail",
+  "changeEmailCurrentPassword": "Aktuelles Passwort",
+  "changeEmailEnterNew": "Neue E-Mail eingeben",
+  "changeEmailEnterPassword": "Passwort eingeben",
+  "changeEmailUpdate": "Aktualisieren",
+  "changeEmailCancel": "Abbrechen",
+  "changeEmailSuccessTitle": "Neue E-Mail prüfen",
+  "changeEmailSuccessBody": "Ein Bestätigungslink wurde gesendet an:\n\n{email}\n\nBitte öffne die E-Mail und klicke auf den Link. Die E-Mail-Adresse wird erst nach Bestätigung geändert.\n\nNach der Bestätigung bitte die App neu starten.",
+  "@changeEmailSuccessBody": {
+    "placeholders": {
+      "email": { "type": "String" }
+    }
+  },
+
+  "changePasswordTitle": "Passwort ändern",
+  "changePasswordCurrent": "Aktuelles Passwort",
+  "changePasswordNew": "Neues Passwort",
+  "changePasswordConfirm": "Neues Passwort bestätigen",
+  "changePasswordEnterCurrent": "Aktuelles Passwort eingeben",
+  "changePasswordEnterNew": "Neues Passwort eingeben",
+  "changePasswordConfirmNew": "Neues Passwort bestätigen",
+  "changePasswordMismatch": "Passwörter stimmen nicht überein",
+  "changePasswordSuccess": "Passwort erfolgreich aktualisiert.",
+  "changePasswordUpdate": "Aktualisieren",
+
+  "deleteAccountTitle": "Konto löschen",
+  "deleteAccountConfirm": "Bist du sicher, dass du dein Konto dauerhaft löschen möchtest?",
+  "deleteAccountEnterPassword": "Passwort zur Bestätigung eingeben",
+  "deleteAccountPasswordRequired": "Bitte Passwort eingeben",
+  "deleteAccountDelete": "Löschen",
+  "deleteAccountSuccess": "Konto erfolgreich gelöscht",
+  "deleteAccountError": "Fehler beim Löschen des Kontos",
+
+  "legalPageTitle": "Rechtliche Informationen",
+  "legalTerms": "Allgemeine Geschäftsbedingungen",
+  "legalPrivacy": "Datenschutzerklärung",
+  "legalCookie": "Cookie-Richtlinie",
+  "legalCookieConsent": "Cookie-Einwilligung",
+  "legalNotice": "Impressum",
+  "legalContentSoon": "Inhalt folgt in Kürze.",
+
+  "influencerSwipeTitle": "Influencer Swiping",
+  "swipeProfileOf": "Profil {current} von {total}",
+  "@swipeProfileOf": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "noPlaylistsFound": "Keine Playlists gefunden",
+  "noPlaylistsHint": "Versuche andere Filter oder füge eine neue Playlist hinzu.",
+  "noInfluencersFound": "Keine Influencer gefunden",
+  "linkToPlaylist": "Link zur Playlist",
+  "playlistDescriptionLabel": "Beschreibung der Wiedergabeliste",
+  "influencerBioLabel": "Biografie",
+  "filterTitle": "Filter Playlists",
+  "filterAllGenres": "Alle Genres",
+  "filterGenreLabel": "Genre",
+  "filterAllPlatforms": "Alle Plattformen",
+  "filterPlatformLabel": "Plattform",
+  "filterAll": "Alle",
+  "filterExchangeAvailable": "Tausch Verfügbar",
+  "filterNoExchange": "Kein Tausch",
+  "filterExchangeLabel": "Tauschbereitschaft",
+  "filterReset": "Zurücksetzen",
+  "filterDone": "Fertig",
+  "receivedMessages": "📩 Empfangene Nachrichten",
+  "noMessagesYet": "Noch keine Nachrichten 👀",
+  "noMessagesYetFallback": "Noch keine Nachrichten",
+  "labelSaves": "Saves",
+  "labelFollowers": "Follower",
+  "defaultUnknown": "Unbekannt",
+  "defaultUntitled": "Unbenannt",
+
+  "swipeNext": "Nächstes",
+  "swipePrevious": "Vorheriges",
+  "chatOwnerButton": "Empfangene Nachrichten",
+  "chatAlreadyUnlocked": "Bereits freigeschaltet",
+  "chatContactButton": "Kontaktieren",
+
+  "badgeSeen": "Gesehen",
+  "badgeNew": "Neu",
+
+  "myPlaylistsCount": "Meine Playlists ({count})",
+  "@myPlaylistsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "myInfluencersCount": "Meine Influencer ({count})",
+  "@myInfluencersCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "confirmDeleteTitle": "Bestätigung",
+  "confirmDeletePlaylistMessage": "Willst du diese Playlist wirklich löschen?",
+  "playlistDeletedSuccess": "Playlist erfolgreich gelöscht",
+  "deleteErrorMessage": "Fehler beim Löschen: {error}",
+  "@deleteErrorMessage": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "genresLabel": "Genres",
+  "exchangeLabel": "Songtausch",
+  "createdLabel": "Erstellt",
+  "editPlaylistTitle": "Playlist bearbeiten",
+  "titleFieldLabel": "Titel",
+  "savesCountLabel": "Anzahl Saves",
+  "genre1SelectHint": "1. Genre auswählen",
+  "genre1Label": "Genre 1 *",
+  "genre2SelectHint": "2. Genre auswählen (optional)",
+  "genre2Label": "Genre 2 (optional)",
+  "genre3SelectHint": "3. Genre auswählen (optional)",
+  "genre3Label": "Genre 3 (optional)",
+  "exchangeInterestLabel": "Ich bin auch an einem Songtausch interessiert",
+  "exchangeGenre1SelectHint": "Tausch Genre 1 auswählen",
+  "exchangeGenre1Label": "Tausch Genre 1 *",
+  "exchangeGenre2SelectHint": "Tausch Genre 2 (optional)",
+  "exchangeGenre2Label": "Tausch Genre 2 (optional)",
+  "exchangeGenre3SelectHint": "Tausch Genre 3 (optional)",
+  "exchangeGenre3Label": "Tausch Genre 3 (optional)",
+  "descriptionFieldLabel": "Beschreibung",
+  "invalidNumberError": "Bitte gib eine gültige Zahl ein.",
+  "playlistUpdatedSuccess": "Playlist aktualisiert",
+  "saveButton": "Speichern",
+  "uploadSuccessTitle": "Erfolgreich",
+  "uploadSuccessMessage": "Das Bild wurde hochgeladen und gespeichert.",
+  "noImageSelectedError": "Kein Bild ausgewählt.",
+  "uploadFailedError": "Upload fehlgeschlagen: {error}",
+  "@uploadFailedError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "imageTooLargeError": "Bild muss kleiner als 10MB sein",
+  "editInfluencerTitle": "Influencer bearbeiten",
+  "biographyHintLabel": "Biografie eingeben",
+  "influencerUpdatedSuccess": "Influencer wurde erfolgreich aktualisiert",
+  "influencerUpdateError": "Fehler beim Aktualisieren des Influencers",
+  "influencerDeletedSuccess": "Influencer gelöscht",
+  "playlistSavedSuccess": "Playlist erfolgreich gespeichert!",
+  "saveErrorMessage": "Fehler beim Speichern: {error}",
+  "@saveErrorMessage": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "playlistTitleFieldLabel": "Titel deiner Playlist *",
+  "streamingPlatformLabel": "Streaming Plattform *",
+  "selectPlatformError": "Bitte Plattform auswählen",
+  "savesCountRequiredLabel": "Anzahl Saves *",
+  "requiredFieldError": "Pflichtfeld",
+  "minimumOneError": "Muss mindestens 1 sein",
+  "playlistLinkOptionalLabel": "Link zur Playlist (Optional)",
+  "selectGenreError": "Bitte Genre auswählen",
+  "uploadImageLabel": "Bild hochladen",
+  "backToHome": "Zurück zum Hauptmenü",
+  "exchangeGenresSectionTitle": "Musikrichtung meines Tauschsongs",
+  "addInfluencerTitle": "Influencer hinzufügen",
+  "createPlaylistPageTitle": "Neue Playlist erstellen",
+  "influencerTitleLabel": "Titel *",
+  "socialMediaPlatformLabel": "Social-Media-Plattform *",
+  "followersRequiredLabel": "Follower *",
+  "biographyOptionalLabel": "Biographie (optional)",
+  "influencerSavedSuccess": "Influencer erfolgreich gespeichert!",
+  "influencerSaveError": "Fehler: {error}",
+  "@influencerSaveError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "uploadInfluencerImageLabel": "Influencer Bild hochladen",
+  "backToMainMenu": "Zurück zum Hauptmenü"
+}
